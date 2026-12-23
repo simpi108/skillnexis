@@ -1,0 +1,42 @@
+#root {
+    min-height: 100vh;
+}
+
+a {
+    color: #2563eb;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-card {
+    border-left: 4px solid #2563eb;
+}
+
+.task-card button:last-child {
+    background: #dc2626;
+}
+
+.task-card button:last-child:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .dashboard {
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .auth-form {
+        width: 90%;
+    }
+}
